@@ -1,3 +1,7 @@
+---
+seo_title: "dtollib: Python Data Acquisition for DT9805 and DT9806 USB Modules"
+---
+
 # dtollib
 
 Experiment-facing DT-Open Layers acquisition tools for Python.
