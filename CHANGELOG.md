@@ -6,6 +6,14 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html) and
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-23
+
+### Changed
+
+- Requires `anyio` 4.14 or newer.
+- The documentation link on PyPI points to the current docs site,
+  <https://dtollib.graysonbellamy.dev/>.
+
 ## [0.1.0] - 2026-05-29
 
 First public release. `dtollib` is an experiment-facing, async-first
@@ -321,5 +329,6 @@ five CLIs (`dtol-discover` / `dtol-diag` / `dtol-capture` / `dtol-read` /
 - Continuous AI, the §12.3.2 callback bridge, `BufferPlan`, `record()`,
   durable sinks. Phase 3.
 
-[Unreleased]: https://github.com/GraysonBellamy/dtollib/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/GraysonBellamy/dtollib/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/GraysonBellamy/dtollib/releases/tag/v0.1.1
 [0.1.0]: https://github.com/GraysonBellamy/dtollib/releases/tag/v0.1.0
