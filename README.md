@@ -1,5 +1,7 @@
 # dtollib
 
+**Documentation:** <https://dtollib.graysonbellamy.dev/>
+
 Experiment-facing DT-Open Layers acquisition layer for Python.
 
 `dtollib` is a typed, lifecycle-managed acquisition layer over a
