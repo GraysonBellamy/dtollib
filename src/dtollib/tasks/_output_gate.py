@@ -97,4 +97,5 @@ def ao_volts_to_codes(
     span = max_val - min_val
     frac = np.zeros_like(volts) if span == 0 else (volts - min_val) / span
     codes = np.rint(frac * full_scale)
-    return np.clip(codes, 0, full_scale).astype(np.uint16)
+    result: npt.NDArray[Any] = np.clip(codes, 0, full_scale).astype(np.uint16)
+    return result
